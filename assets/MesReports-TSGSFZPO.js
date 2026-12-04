@@ -1,0 +1,1 @@
+import{ae as t,bl as o,o as s,g as p,h as a}from"./index-Qyk_K0Gi.js";const l={__name:"MesReports",setup(u){const e=t(),r=o();return s(()=>{e.query.tab==="subscriptions"?r.replace({path:"/reportPeriodConfig"}):r.replace({path:"/reports-add",query:{group:"production",...e.query.type?{type:e.query.type}:{}}})}),(c,n)=>(p(),a("div"))}};export{l as default};
