@@ -1,0 +1,1 @@
+function u(t){if(!t||t.oee===null||t.oee===void 0)return null;const n=Number(t.pbt_s);return!(n>0)||n>=3600?null:n<60?{unit:"s",n:Math.round(n)}:{unit:"min",n:Math.min(59,Math.round(n/60))}}export{u as s};
